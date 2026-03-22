@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta content="width=width-device" name="viewport"initial-scale="1.0">
+        <link rel="stylesheet" href="styles.css">
+        <link rel="stylesheet" href="https://use.typekit.net/eob3nek.css">
+        <title>Flex</title>
+    </head>
+    <body>
+        <div class="container">
+        <header class="site-head">
+            <h1>PETS</h1>
+            <h3>Everyone's Best Friends</h3>
+            <nav> 
+                <ul class="main-nav">
+                    <li>
+                        <a href="linkedtext">Home</a>
+                    </li>
+                    <li>
+                        <a href="linkedtext">Dogs</a>
+                    </li>
+                    <li>
+                        <a href="linkedtext">Cats</a>
+                    </li>
+                    <li>
+                        <a href="linkedtext">Fish</a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+
+        <main class="flex-container">  
+         <aside class="fish-links">
+            <h3> Quick Links for Fish! </h3>
+                <ul>
+                    <li>
+                        <a href="linkedtext">Fresh Water</a>
+                    </li>
+                    <li>
+                        <a href="linkedtext">Salt Water</a>
+                    </li>
+                </ul>
+            </aside>
+
+            <article class="fish">
+            <h2> About Fish </h2>
+            <p> 
+                This page is about fish. 
+                <br>This page is using display: flex to create the two-column sidebar in a 
+                fixed-width layout. To create this layout you need to add: <br>
+            </p>
+            <p> 
+                <ul> 
+                    <li>
+                        Classes to their proper tags
+                    </li>
+                    <li> 
+                        A div to create the max-width centered layout with the class of wrapper
+                    </li>
+                    <li>
+                        A div to create the "flex container" 
+                        which encompasses the aside and the main as the two columns
+                    </li>
+                    <li>
+                        Set widths in sidebar and main that equal 100%, then 
+                        us gap property in the flex container to create a space 
+                        between them.
+                    </li>
+                </ul>
+            </p>
+
+            <p> 
+                You can learn more about setting up your aquarium, and whether 
+                fresh water or salt water fish are the best fit for you! Keep in 
+                mind that fresh water fish are easier to care for, which is important. 
+                Keeping fish healthy is a lot harder than you would think.
+            </p>
+            </article>
+        </main>
+
+        <footer class="site-end"> 
+            <ul> 
+                <li>
+                    <a href="https://www.facebook.com">Facebook</a>
+                </li>
+                <li>
+                    <a href="https://www.instagram.com">Instagram</a>
+                </li>
+                <li>
+                    <a href="https://www.twitter.com">Twitter</a>
+                </li>
+            </ul>
+        </footer>
+    </div>
+        </body>
+</html>
